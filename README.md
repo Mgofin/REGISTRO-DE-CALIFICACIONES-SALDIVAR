@@ -17,6 +17,7 @@ Aquí podemos observar el registro de un estudiante con sus tres calificaciones.
 
 ## Captura 3: Estudiante reprobado
 <img width="793" height="496" alt="image" src="https://github.com/user-attachments/assets/c1daecee-fe14-4dd9-b491-5a2d72e78299" />
+
 En esta captura registramos un estudiante con calificaciones de un promedio inferior a 70 puntos, el programa lo identifica como reprobado, actualiza el contador de reprobados y toma en cuenta su promedio para los resultados generales del curso.
 
 <img width="403" height="246" alt="image" src="https://github.com/user-attachments/assets/8e075d68-9aec-4635-91ba-b9345c1c64d9" />
