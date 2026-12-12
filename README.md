@@ -17,7 +17,6 @@ Aquí podemos observar el registro de un estudiante con sus tres calificaciones.
 
 ## Captura 3: Estudiante reprobado
 <img width="793" height="496" alt="image" src="https://github.com/user-attachments/assets/c1daecee-fe14-4dd9-b491-5a2d72e78299" />
-
 En esta captura registramos un estudiante con calificaciones de un promedio inferior a 70 puntos, el programa lo identifica como reprobado, actualiza el contador de reprobados y toma en cuenta su promedio para los resultados generales del curso.
 
 <img width="403" height="246" alt="image" src="https://github.com/user-attachments/assets/8e075d68-9aec-4635-91ba-b9345c1c64d9" />
@@ -32,4 +31,4 @@ Aquí podemos observar cómo el programa verifica la información antes de regis
 ## Captura 5: Resumen general
 <img width="482" height="246" alt="image" src="https://github.com/user-attachments/assets/b1d330cc-2f76-4775-9882-241a92122e5e" />
 
-En esta última captura se muestra el resumen después de registrar varios estudiantes. Al presionar Resumen, el programa presenta la cantidad de aprobados y reprobados, el promedio general del curso y el promedio más alto registrado. Estos resultados se mantienen aunque utilicemos el botón Nuevo para registrar otro estudiante.
+En esta última captura se muestra el resumen después de registrar varios estudiantes, al presionar Resumen el programa presenta la cantidad de aprobados y reprobados, el promedio general del curso y el promedio más alto registrado, también cabe aclarar que los resultados se mantienen aunque utilicemos el botón Nuevo para registrar otro estudiante.
